@@ -1,0 +1,21 @@
+# Môi trường ảo Python
+venv/
+.venv/
+env/
+
+# Các file Model và Trọng số nặng
+models/
+*.ckpt
+*.safetensors
+*.pth
+
+# Dữ liệu huấn luyện và kết quả tạm thời
+dataset/
+eval_debug/
+Volume/
+
+# Các file ảnh/kết quả sinh ra khi test
+*.png
+*.jpg
+*.jpeg
+*.csv
